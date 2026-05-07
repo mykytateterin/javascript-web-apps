@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+    <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+    rel="stylesheet"
+    >
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Calculator</title>
+  </head>
+
+  <body>
+    <div class="main-page">
+      <header>
+        <div class="header">
+          <nav class="header-nav">
+            <a class="logo">
+              <img src="images/icon.png" alt="logo" width="60">
+            </a>
+          </nav>
+        </div>
+      </header>
+      <main class="main">
+        <h1>Calculator</h1>
+        <div class="calculator">
+          <div class="display">
+            <input id="show-display" type="text" readonly size="18" >
+            <input
+              id="show-second-display"
+              type="text"
+              readonly
+              size="3"
+            >
+          </div>
+          <ul class="keys" id="keys">
+            <li>
+              <input type="button" class="button gray" value="mrc">
+              <input type="button" class="button gray" value="m-">
+              <input type="button" class="button gray" value="m+">
+              <button type="button" class="button pink" value="/">÷</button>
+            </li>
+            <li>
+              <input type="button" class="button black" value="7">
+              <input type="button" class="button black" value="8">
+              <input type="button" class="button black" value="9">
+              <button type="button" class="button pink" value="*">×</button>
+            </li>
+            <li>
+              <input type="button" class="button black" value="4">
+              <input type="button" class="button black" value="5">
+              <input type="button" class="button black" value="6">
+              <button type="button" class="button pink" value="-">
+                &#8722;
+              </button>
+            </li>
+            <li>
+              <input type="button" class="button black" value="1">
+              <input type="button" class="button black" value="2">
+              <input type="button" class="button black" value="3">
+              <input type="button" class="button pink" value="+">
+            </li>
+            <li>
+              <input type="button" class="button black" value="0">
+              <input type="button" class="button black" value=".">
+              <button type="button" class="button black" value="C">On/C</button>
+              <input
+                type="button"
+                class="button orange"
+                id="equal"
+                value="="
+                disabled
+              >
+            </li>
+          </ul>
+        </div>
+      </main>
+      <footer>
+        <div class="footer">
+          <div class="footer-team">
+            <p class="footer-team-title">Development Team:</p>
+            <ul>
+              <li class="footer-team-text">
+                  Vlad Brodich
+              </li>
+              <li class="footer-team-text">
+                  Mykyta Teterin
+              </li>
+            </ul>
+          </div>
+          <p class="footer-date">January 31, 2024</p>
+        </div>
+      </footer>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>

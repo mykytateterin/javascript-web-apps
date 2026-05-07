@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Web Apps Collection</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-color: #1e293b;
+            --text-secondary: #64748b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding: 2rem 0;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-color);
+        }
+
+        p.subtitle {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            text-decoration: none;
+            color: inherit;
+            border: 1px solid #e2e8f0;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+            border-color: var(--primary-color);
+        }
+
+        .card h2 {
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary-color);
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            flex-grow: 1;
+        }
+
+        .tag {
+            display: inline-block;
+            background-color: #e0f2fe;
+            color: #0369a1;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-top: 1rem;
+            width: fit-content;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 4rem;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 1rem;
+            }
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>JavaScript Web Apps</h1>
+            <p class="subtitle">Collection of pure JavaScript applications demonstrating mastery of DOM manipulation, Fetch API, OOP, LocalStorage, etc.</p>
+        </header>
+
+        <main class="grid">
+            <a href="todo-list-api/" class="card">
+                <h2>Todo List (API)</h2>
+                <p>Dynamic task manager syncing with a mock server via RESTful API calls. Features real-time updates and class-based architecture.</p>
+                <span class="tag">Fetch API & OOP</span>
+            </a>
+
+            <a href="user-management/" class="card">
+                <h2>User Management</h2>
+                <p>CRUD system for managing user records. Persists data via LocalStorage and handles complex object manipulation.</p>
+                <span class="tag">CRUD & LocalStorage</span>
+            </a>
+
+            <a href="todo-list-basic/" class="card">
+                <h2>Todo List (Basic)</h2>
+                <p>Fast, persistent client-side task list. Focuses on efficient DOM updates and state management.</p>
+                <span class="tag">DOM & State</span>
+            </a>
+
+            <a href="calculator/" class="card">
+                <h2>Advanced Calculator</h2>
+                <p>Fully functional calculator with memory operations and error handling logic.</p>
+                <span class="tag">Logic & Algorithms</span>
+            </a>
+
+            <a href="box-animator/" class="card">
+                <h2>Box Animator</h2>
+                <p>Interactive animation tool. Control speed and movement with automatic collision detection.</p>
+                <span class="tag">Animation & Interval</span>
+            </a>
+
+            <a href="random-interactive-generator/" class="card">
+                <h2>Interactive Generator</h2>
+                <p>Generates 100+ random elements with custom drag-and-drop physics using mouse events.</p>
+                <span class="tag">DOM Generation</span>
+            </a>
+        </main>
+
+        <footer>
+            <p>Made by Mykyta Teterin</p>
+        </footer>
+    </div>
+</body>
+</html>
